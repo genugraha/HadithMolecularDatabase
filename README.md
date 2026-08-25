@@ -45,9 +45,12 @@ Each `.rar` archive contains:
 4. Cross-reference the 3D structures with the provided Excel (`.xlsx`) file to track the origin of the botanical species and SMILES strings.
 
 ## Citation
-If you utilize this database in your research, please cite our corresponding paper:
 
-> **Nugraha, G., Indriani, O., & Delsy, E. V. Y. (2026).** *From Classical Texts to In Silico Discovery: A 3D-Optimized, Open-Access Molecular Database of Hadith-Derived Natural Products.* [Insert Journal Name]. DOI: [To be added upon publication]
+If you utilize this database in your research, please cite our official dataset repository:
+
+> **Nugraha, G., Indriani, O., & Delsy, E. V. Y. (2026).** *From Classical Texts to In Silico Discovery: A 3D-Optimized, Open-Access Molecular Database of Hadith-Derived Natural Products* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22102026
+
+*(Note: A peer-reviewed methodological article detailing the construction of this database is currently under review).*
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
